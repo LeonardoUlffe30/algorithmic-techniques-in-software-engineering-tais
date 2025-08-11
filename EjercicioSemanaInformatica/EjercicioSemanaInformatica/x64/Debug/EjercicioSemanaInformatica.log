@@ -1,0 +1,17 @@
+﻿  main.cpp
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioSemanaInformatica\EjercicioSemanaInformatica\PriorityQueue.h(49,29): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "main.cpp")
+      C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioSemanaInformatica\EjercicioSemanaInformatica\PriorityQueue.h(49,29):
+      el contexto de creación de instancias de la plantilla (el más antiguo primero) es
+          C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioSemanaInformatica\EjercicioSemanaInformatica\main.cpp(42,24):
+          Vea la referencia a la creación de una instancia de clase plantilla "PriorityQueue<int,std::less<int>>" que se está compilando
+          C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioSemanaInformatica\EjercicioSemanaInformatica\PriorityQueue.h(47,10):
+          al compilar la función del miembro clase plantilla "void PriorityQueue<int,std::less<int>>::push(const T &)"
+          with
+          [
+              T=int
+          ]
+              C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioSemanaInformatica\EjercicioSemanaInformatica\main.cpp(43,17):
+              vea la primera referencia a “PriorityQueue<int,std::less<int>>::push” en “resolver”
+  
+  EjercicioSemanaInformatica.vcxproj -> C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioSemanaInformatica\x64\Debug\EjercicioSemanaInformatica.exe

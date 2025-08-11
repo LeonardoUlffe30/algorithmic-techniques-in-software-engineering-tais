@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioPeajeSombra\EjercicioPeajeSombra\main.cpp(86,16): warning C4101: 'nodo2': variable local sin referencia
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioPeajeSombra\EjercicioPeajeSombra\main.cpp(86,9): warning C4101: 'nodo1': variable local sin referencia
+  EjercicioPeajeSombra.vcxproj -> C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioPeajeSombra\x64\Debug\EjercicioPeajeSombra.exe

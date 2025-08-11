@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioPetrolerosHundidos\EjercicioPetrolerosHundidos\main.cpp(44,58): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioPetrolerosHundidos\EjercicioPetrolerosHundidos\main.cpp(44,71): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  EjercicioPetrolerosHundidos.vcxproj -> C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioPetrolerosHundidos\x64\Debug\EjercicioPetrolerosHundidos.exe

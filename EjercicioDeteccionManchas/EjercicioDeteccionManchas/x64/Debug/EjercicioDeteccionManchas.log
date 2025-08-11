@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioDeteccionManchas\EjercicioDeteccionManchas\main.cpp(54,31): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioDeteccionManchas\EjercicioDeteccionManchas\main.cpp(54,44): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  EjercicioDeteccionManchas.vcxproj -> C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioDeteccionManchas\x64\Debug\EjercicioDeteccionManchas.exe

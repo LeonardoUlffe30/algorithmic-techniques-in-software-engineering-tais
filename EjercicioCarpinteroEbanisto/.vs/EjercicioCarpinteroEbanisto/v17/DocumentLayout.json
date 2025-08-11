@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioCarpinteroEbanisto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF726A00-EFBF-45F2-A92F-1CC92B22F755}|EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto.vcxproj|C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DF726A00-EFBF-45F2-A92F-1CC92B22F755}|EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto.vcxproj|solutionrelative:EjercicioCarpinteroEbanisto\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF726A00-EFBF-45F2-A92F-1CC92B22F755}|EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto.vcxproj|C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto\\casos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DF726A00-EFBF-45F2-A92F-1CC92B22F755}|EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto.vcxproj|solutionrelative:EjercicioCarpinteroEbanisto\\casos.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 319,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "casos.txt",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto\\casos.txt",
+              "RelativeDocumentMoniker": "EjercicioCarpinteroEbanisto\\casos.txt",
+              "ToolTip": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto\\casos.txt",
+              "RelativeToolTip": "EjercicioCarpinteroEbanisto\\casos.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-06-20T17:42:27.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto\\main.cpp",
+              "RelativeDocumentMoniker": "EjercicioCarpinteroEbanisto\\main.cpp",
+              "ToolTip": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioCarpinteroEbanisto\\EjercicioCarpinteroEbanisto\\main.cpp",
+              "RelativeToolTip": "EjercicioCarpinteroEbanisto\\main.cpp",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-02T18:05:57.667Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

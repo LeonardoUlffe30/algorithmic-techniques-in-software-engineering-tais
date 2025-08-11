@@ -1,0 +1,40 @@
+11
+C e 10
+C p 30
+E p 30
+C f 20
+C p 20
+C q 20
+C q 10
+C e 20
+TC
+C e 10
+TC
+11
+C a 10
+C b 10
+C c 10
+C d 10
+C e 10
+C f 10
+C g 10
+C h 10
+TC
+C i 10
+TC
+9
+C quickSort 31
+C mergeSort 40
+C burbuja 17
+C quickSort 8
+TC
+C heapSort 19
+C burbuja 1
+E mergeSort 6
+TC
+5
+C Hulk 1000
+C Ironman 3000
+E Hulk 1000
+C Superman 3000
+TC

@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioRecurrencia2\EjercicioRecurrencia2\main.cpp(38,11): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioRecurrencia2\EjercicioRecurrencia2\main.cpp(39,11): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  EjercicioRecurrencia2.vcxproj -> C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioRecurrencia2\x64\Debug\EjercicioRecurrencia2.exe

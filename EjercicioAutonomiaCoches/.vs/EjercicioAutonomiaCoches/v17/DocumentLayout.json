@@ -1,0 +1,60 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioAutonomiaCoches\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE83AC01-F5CC-44D3-B96B-8AFC57F74D1D}|EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches.vcxproj|C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EE83AC01-F5CC-44D3-B96B-8AFC57F74D1D}|EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches.vcxproj|solutionrelative:EjercicioAutonomiaCoches\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE83AC01-F5CC-44D3-B96B-8AFC57F74D1D}|EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches.vcxproj|C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches\\casos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EE83AC01-F5CC-44D3-B96B-8AFC57F74D1D}|EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches.vcxproj|solutionrelative:EjercicioAutonomiaCoches\\casos.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 917,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches\\main.cpp",
+              "RelativeDocumentMoniker": "EjercicioAutonomiaCoches\\main.cpp",
+              "ToolTip": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches\\main.cpp",
+              "RelativeToolTip": "EjercicioAutonomiaCoches\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-13T20:34:31.735Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 146,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "casos.txt",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches\\casos.txt",
+              "RelativeDocumentMoniker": "EjercicioAutonomiaCoches\\casos.txt",
+              "ToolTip": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioAutonomiaCoches\\EjercicioAutonomiaCoches\\casos.txt",
+              "RelativeToolTip": "EjercicioAutonomiaCoches\\casos.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-13T20:34:40.08Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

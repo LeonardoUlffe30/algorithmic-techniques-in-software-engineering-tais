@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioUnidadCuriosaMonitorizacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4236C841-CFE3-4ABA-B6CA-62471E7EA2CF}|EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion.vcxproj|C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4236C841-CFE3-4ABA-B6CA-62471E7EA2CF}|EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion.vcxproj|solutionrelative:EjercicioUnidadCuriosaMonitorizacion\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4236C841-CFE3-4ABA-B6CA-62471E7EA2CF}|EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion.vcxproj|C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion\\casos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4236C841-CFE3-4ABA-B6CA-62471E7EA2CF}|EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion.vcxproj|solutionrelative:EjercicioUnidadCuriosaMonitorizacion\\casos.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "casos.txt",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion\\casos.txt",
+              "RelativeDocumentMoniker": "EjercicioUnidadCuriosaMonitorizacion\\casos.txt",
+              "ToolTip": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion\\casos.txt",
+              "RelativeToolTip": "EjercicioUnidadCuriosaMonitorizacion\\casos.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-06-09T17:03:44.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion\\main.cpp",
+              "RelativeDocumentMoniker": "EjercicioUnidadCuriosaMonitorizacion\\main.cpp",
+              "ToolTip": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioUnidadCuriosaMonitorizacion\\EjercicioUnidadCuriosaMonitorizacion\\main.cpp",
+              "RelativeToolTip": "EjercicioUnidadCuriosaMonitorizacion\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-09T17:03:34.466Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

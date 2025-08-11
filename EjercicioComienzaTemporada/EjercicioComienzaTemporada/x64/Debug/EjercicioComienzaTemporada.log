@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioComienzaTemporada\EjercicioComienzaTemporada\main.cpp(40,23): warning C4267: 'return': conversión de 'size_t' a 'int'; posible pérdida de datos
+  EjercicioComienzaTemporada.vcxproj -> C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioComienzaTemporada\x64\Debug\EjercicioComienzaTemporada.exe

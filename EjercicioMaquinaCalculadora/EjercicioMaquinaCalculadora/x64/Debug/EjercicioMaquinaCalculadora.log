@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioMaquinaCalculadora\EjercicioMaquinaCalculadora\main.cpp(57,1): warning C4715: 'bfs': no todas las rutas de acceso de control devuelven un valor
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioMaquinaCalculadora\EjercicioMaquinaCalculadora\main.cpp(35,1): warning C4715: 'adyacente': no todas las rutas de acceso de control devuelven un valor
+  EjercicioMaquinaCalculadora.vcxproj -> C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioMaquinaCalculadora\x64\Debug\EjercicioMaquinaCalculadora.exe

@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioFiestaGraduacion\EjercicioFiestaGraduacion\main.cpp(55,11): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioFiestaGraduacion\EjercicioFiestaGraduacion\main.cpp(55,26): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioFiestaGraduacion\EjercicioFiestaGraduacion\main.cpp(55,44): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  EjercicioFiestaGraduacion.vcxproj -> C:\Users\Leonardo\Desktop\UCM\2024-2025\TÉCNICAS ALGORÍTMICAS DE INGENIERÍA DEL SOFTWARE\JUEZ\EjercicioFiestaGraduacion\x64\Debug\EjercicioFiestaGraduacion.exe

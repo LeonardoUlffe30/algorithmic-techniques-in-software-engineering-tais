@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioQueAcabePronto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26F79AE2-AA72-4A48-967B-E5E745B4E58A}|EjercicioQueAcabePronto\\EjercicioQueAcabePronto.vcxproj|C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioQueAcabePronto\\EjercicioQueAcabePronto\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{26F79AE2-AA72-4A48-967B-E5E745B4E58A}|EjercicioQueAcabePronto\\EjercicioQueAcabePronto.vcxproj|solutionrelative:EjercicioQueAcabePronto\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\include\\vector||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26F79AE2-AA72-4A48-967B-E5E745B4E58A}|EjercicioQueAcabePronto\\EjercicioQueAcabePronto.vcxproj|C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioQueAcabePronto\\EjercicioQueAcabePronto\\casos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{26F79AE2-AA72-4A48-967B-E5E745B4E58A}|EjercicioQueAcabePronto\\EjercicioQueAcabePronto.vcxproj|solutionrelative:EjercicioQueAcabePronto\\casos.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 705,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "vector",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\include\\vector",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\include\\vector",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\include\\vector",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\include\\vector",
+              "ViewState": "AgIAAFMHAAAAAAAAAAAtwF8HAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-01-15T21:10:52.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioQueAcabePronto\\EjercicioQueAcabePronto\\main.cpp",
+              "RelativeDocumentMoniker": "EjercicioQueAcabePronto\\main.cpp",
+              "ToolTip": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioQueAcabePronto\\EjercicioQueAcabePronto\\main.cpp",
+              "RelativeToolTip": "EjercicioQueAcabePronto\\main.cpp",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAowC8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-11T16:56:03.97Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 130,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "casos.txt",
+              "DocumentMoniker": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioQueAcabePronto\\EjercicioQueAcabePronto\\casos.txt",
+              "RelativeDocumentMoniker": "EjercicioQueAcabePronto\\casos.txt",
+              "ToolTip": "C:\\Users\\Leonardo\\Desktop\\UCM\\2024-2025\\T\u00C9CNICAS ALGOR\u00CDTMICAS DE INGENIER\u00CDA DEL SOFTWARE\\JUEZ\\EjercicioQueAcabePronto\\EjercicioQueAcabePronto\\casos.txt",
+              "RelativeToolTip": "EjercicioQueAcabePronto\\casos.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-01-11T16:56:16.125Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
